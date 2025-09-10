@@ -1,0 +1,35 @@
+/* reset css */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 1080px;
+    background-color: rgba(46, 151, 109, 0.586);
+    display: flex;
+   justify-content: center;
+    align-items: center;
+}
+
+h1{
+    font-size: 128px;
+    font-family: sans-serif;
+}
+h2{
+    text-align: center;
+    font-size: 48px;
+    font-family: sans-serif;
+    font-weight: 100;
+}
+.destaque{
+    background-color: rgba(4, 5, 8, 0.914);
+    color: aliceblue;
+    padding: 8px 32x;
+    transition: 1s;
+}
+
+.destaque:hover{
+    background-color: rgba(38, 64, 124, 0.772);
+    padding: 8px 128px;
+}
